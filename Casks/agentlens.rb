@@ -1,6 +1,6 @@
 cask "agentlens" do
-  version "0.1.31"
-  sha256 "c34ad5a244b3d6c6dcb00c047075c86163226bbaada6b170e21abd7006389023"
+  version "0.1.32"
+  sha256 "2645ea64cc0c819de4f3fa67a3a361615157e6d7cbe988185d752e69232a2481"
 
   url "https://github.com/hayteknoloji/homebrew-agentlens/releases/download/v#{version}/AgentLens-#{version}.zip"
   name "AgentLens"
